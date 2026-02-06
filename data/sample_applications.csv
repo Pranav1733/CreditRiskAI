@@ -1,0 +1,4 @@
+id,name,income,liabilities,credit_score,loan_amount
+1,John Doe,50000,10000,720,20000
+2,Jane Smith,75000,20000,680,30000
+3,Bob Lee,60000,15000,640,25000
